@@ -75,5 +75,8 @@
     "last 2 versions",
     "not dead",
     "not ie 11"
-  ]
+  ],
+  "resolutions": {
+    "tar": "~8.0.5"
+  }
 }
