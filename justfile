@@ -13,7 +13,7 @@ default:
 install:
     yarn install
 
-# 開発サーバを起動 (vue-cli-service serve)
+# 開発サーバを起動 (vite)
 serve:
     yarn serve
 

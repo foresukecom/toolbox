@@ -102,7 +102,6 @@
 </template>
 
 <script>
-/* global BigInt */
 import CopyButton from '@/components/CopyButton.vue';
 
 const PREFIXES = { 2: '0b', 8: '0o', 16: '0x' };
