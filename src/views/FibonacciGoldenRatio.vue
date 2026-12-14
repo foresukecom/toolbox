@@ -161,7 +161,6 @@
 </template>
 
 <script>
-/* global BigInt */
 
 const STORAGE_KEY = 'toolbox.fibonacciGoldenRatio.settings';
 const MAX_TERMS = 100;

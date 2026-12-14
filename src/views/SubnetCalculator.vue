@@ -129,7 +129,6 @@
 </template>
 
 <script>
-/* global BigInt */
 import CopyButton from '@/components/CopyButton.vue';
 import {
   parseNetworkInput,

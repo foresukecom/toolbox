@@ -254,7 +254,7 @@ export default {
       const count = Math.min(6, Math.max(1, (navigator.hardwareConcurrency || 2) - 1));
       try {
         for (let i = 0; i < count; i++) {
-          const worker = new Worker(new URL('../utilities/mandelbrot.worker.js', import.meta.url));
+          const worker = new Worker(new URL('../utilities/mandelbrot.worker.js', import.meta.url), { type: 'module' });
           const entry = { worker, busy: false };
           worker.onmessage = (e) => {
             entry.busy = false;
